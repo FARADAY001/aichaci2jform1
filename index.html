@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulaire</title>
+        <link rel="stylesheet" href="style/style.css">
+    </head>
+    <body>
+        <div class="contactez-nous">
+            <h1>Contactez-nous</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, vitae expedita debitis tenetur error obcaecati modi sequi. Neque temporibus eum ea atque ex quasi.
+            </p>
+
+            <form action="#" method="#">
+                <div>
+                    <label for="nom">Votre nom</label>
+                    <input type="text" name="text" id="text" placeholder="Aïcha" required>
+                </div> 
+                <div>
+                    <label for="email">Votre email</label>
+                    <input type="email" name="email" id="email" placeholder="aicha@gmail.com" required>
+                </div>
+                <div>
+                    <label for="sujet">Quel est le sujet de votre message</label>
+                    <select name="sujet" id="sujet" required>
+                        <option value="" disabled selected hidden>Choisissez le sujet de votre message</option>
+                        <option value="probleme-compte">Problème de compte</option>
+                        <option value="question-produit">Question à propos d'un produit</option>
+                        <option value="suivi-commande">suivi de ma commande</option>
+                        <option value="autre">Autres...</option>
+                    </select>
+                </div> 
+                <div>
+                    <label for="message">Votre message</label>
+                    <textarea name="message" id="message" placeholder="Message" required></textarea>
+                </div>
+                <div>
+                    <button type="submit">Envoyer un message</button>
+                </div>
+            </form>
+        </div>
+    </body>
+</html>
